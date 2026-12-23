@@ -19,11 +19,21 @@
 ### 🛠️ Tech Stack / 技術棧
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Pybricks-00A3E0?style=for-the-badge&logo=lego&logoColor=white" alt="Pybricks" />
-  <img src="https://img.shields.io/badge/RobotC-1A1B27?style=for-the-badge&logo=c&logoColor=38BDF8" alt="RobotC" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  </a>
+  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  </a>
+  <a href="https://pybricks.com/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Pybricks-00A3E0?style=for-the-badge&logo=lego&logoColor=white" alt="Pybricks" />
+  </a>
+  <a href="https://www.robotc.net/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/RobotC-1A1B27?style=for-the-badge&logo=c&logoColor=38BDF8" alt="RobotC" />
+  </a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  </a>
 </p>
 
 ---
@@ -31,10 +41,16 @@
 ### 📊 GitHub Stats / 數據統計
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=FireFire9487&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FireFire9487&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <a href="https://github.com/FireFire9487">
+    <img height="170em" src="https://github-readme-stats.vercel.app/api?username=FireFire9487&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/FireFire9487?tab=repositories">
+    <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FireFire9487&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  </a>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=FireFire9487&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <a href="https://github.com/FireFire9487">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=FireFire9487&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  </a>
 </div>
